@@ -1,0 +1,9 @@
+{
+  "name": "mnemonic",
+  "version": "0.2.0",
+  "description": "Event-sourced memory engine plugin for Claude Code — structured, auditable agent memory with relationship graphs, metadata layers, and autonomous persistence",
+  "author": {
+    "name": "hooyao"
+  },
+  "keywords": ["memory", "event-sourcing", "agent-memory", "sqlite"]
+}
